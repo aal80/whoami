@@ -14,7 +14,6 @@
 
 ## Technical publications ([↑](#top))
 
-- ![](./images/new2.png) Lambda MicroVM Demo Playground ([Live demos](https://lambda-microvm-demo-playground.antonaws.com/))
 - ![](./images/new2.png) Building an Auth Layer for Chaos Monkeys (a.k.a. AI Agents) ([article](https://medium.com/@anton.al80/building-an-auth-layer-for-chaos-monkeys-a-k-a-ai-agents-1751fd36d950))
 - ![](./images/new2.png) Building AI Agents with Amazon Bedrock AgentCore and Terraform - From Prototype to Production ([workshop](https://catalog.us-east-1.prod.workshops.aws/workshops/05695036-0049-4114-a660-f15071df92dc/en-US))
 - ![](./images/new2.png) Integrating Amazon Bedrock AgentCore with Workday Agents ([workshop](https://catalog.us-east-1.prod.workshops.aws/workshops/0c20d432-ef19-4874-a1d1-b46e528c9d7e/en-US))
