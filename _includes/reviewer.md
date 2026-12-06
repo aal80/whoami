@@ -1,4 +1,5 @@
 ## Advisor / technical authority / reviewer ([↑](#top))
+- Handling large volume of transactions with AWS Lambda Managed Instances ([link](https://aws.amazon.com/blogs/compute/handling-large-volume-of-transactions-with-aws-lambda-managed-instances/))
 - One Architecture, Any AI Coding Tool: Eliminating the Quality Lottery ([link](https://builder.aws.com/content/3IYNto1I7ZyuX6fzK68cxuErblj/one-architecture-any-ai-coding-tool-eliminating-the-quality-lottery))
 - Connect Amazon Bedrock AgentCore to cross-account knowledge bases ([link](https://aws.amazon.com/blogs/machine-learning/connect-amazon-bedrock-agentcore-to-cross-account-knowledge-bases/))
 - Building Memory-Intensive Apps with AWS Lambda Managed Instances ([link](https://aws.amazon.com/blogs/compute/building-memory-intensive-apps-with-aws-lambda-managed-instances/))
