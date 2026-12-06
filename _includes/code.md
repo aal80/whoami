@@ -1,5 +1,10 @@
 ## Code ([↑](#top))
 
+- AgentCore + Lambda Web Function integration ([link](https://github.com/aws-samples/sample-genai-strats/tree/main/agentcore/lambda-web-function-integration))
+- Ambient Serverless Agent demo for Confluent Current 2027 ([link](https://github.com/aal80/ambient-serverless-agent-demo))
+- AgentCore DOOM ([link](https://github.com/aal80/agentcore-doom))
+- Lambda MicroVM DOOM ([link](https://github.com/aal80/lambda-microvms-doom))
+- Lambda MicroVM Local Web Proxy ([link](https://github.com/aal80/lambda-microvm-local-web-proxy))
 - AgentCore Gateway Deep Dive ([link](https://github.com/aws-samples/sample-genai-strats/tree/main/workshops/agentcore-gateway-deep-dive))
 - Building AI Agents with Amazon Bedrock AgentCore ([link](https://github.com/aws-samples/sample-genai-strats/tree/main/workshops/agentcore-building-ai-agents))
 - Integrating Amazon Bedrock AgentCore Agents with Workday via MCP and A2A [[link](https://github.com/aws-samples/sample-genai-strats/tree/main/workshops/agentcore-workday-integration))
