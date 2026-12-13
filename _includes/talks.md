@@ -1,6 +1,6 @@
 ## Public speaking ([↑](#top))
 
-- ![](./images/new2.png) AWS re:Invent 2026 - Lambda MicroVMs: Strong isolation for agents and beyond ([video](https://www.youtube.com/watch?v=KVQbayaDUkQ), [slides](https://www.dropbox.com/scl/fi/h3rh7sq61aa49blwpvv7z/reinvent2026-svs333-microvm-breakout.pdf?rlkey=fsr7bf0kv0b4up4owc3ohbbmy&st=kw5zjs2a&dl=0), [resources](https://github.com/aal80/reinvent2026-svs337/tree/main))
+- ![](./images/new2.png) AWS re:Invent 2026 - Lambda MicroVMs: Strong isolation for agents and beyond ([video](https://www.youtube.com/watch?v=KVQbayaDUkQ), [slides](https://www.dropbox.com/scl/fi/h3rh7sq61aa49blwpvv7z/reinvent2026-svs333-microvm-breakout.pdf?rlkey=fsr7bf0kv0b4up4owc3ohbbmy&st=kw5zjs2a&dl=0), [resources](https://aal80.github.io/reinvent2026-svs337/))
 - ![](./images/new2.png) AWS re:Invent 2026 - Secure stateful sandboxes for code execution ([slides](https://www.dropbox.com/scl/fi/glp740yxm3id449urzkz0/reinvent2026-svs333-microvm-chalktalk.pdf?rlkey=d0kk32zpcg9y7itxs6w1kxyzc&st=prlfbz98&dl=0))
 - ![](./images/new2.png) Confluent Current 2026 - Serverless Kafka consumers and AI agents ([slides](https://www.dropbox.com/scl/fi/uflhc9mhiy7omowargrvc/2026-confluent-current-ambient-ai-agents.pdf?rlkey=z4rhgk91tg66lq8adrn9htjv7&st=o76glau1&dl=0))
 - ![](./images/new2.png) LASCON 2026 - Who Does Your Agent Think It Is? Identity, Delegation, and Trust in Agentic AI ([slides](https://www.dropbox.com/scl/fi/6j4uxwauv7lfk00bkx60p/lascon2026-who_does_your_agent_think_it_is.pdf?rlkey=n8p2zi3qazx5u581yyftzjs29&st=aunv3c9s&dl=0))
